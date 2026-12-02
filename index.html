@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CÉYLUNE — Botanical Skincare for Slower Rituals</title>
+  <meta name="description" content="CÉYLUNE botanical skincare. Cold-pressed oils, refillable glass and plant-first formulas, made in small batches so your shelf stays simple and your skin stays calm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top" class="is-loading">
+
+  <!-- 1. PRELOADER CURTAIN -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__percent" id="preloader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- 2. FLOATING PILL NAVBAR -->
+  <header class="navbar-wrap" id="navbar-wrap">
+    <nav class="navbar navbar--hero" id="navbar" aria-label="Main navigation">
+      <div class="navbar__links">
+        <a href="#products" class="navbar__link">Shop</a>
+        <a href="#bestsellers" class="navbar__link">Bestsellers</a>
+        <a href="#gallery" class="navbar__link">Gallery</a>
+        <a href="#apothecary" class="navbar__link">About</a>
+      </div>
+
+      <a href="#top" class="navbar__brand" aria-label="CÉYLUNE Home">CÉYLUNE</a>
+
+      <div class="navbar__actions">
+        <div class="navbar__search-wrap">
+          <svg class="navbar__search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="product-search" class="navbar__search" placeholder="Search product..." autocomplete="off" aria-label="Search product" />
+          <div class="search-dropdown" id="search-dropdown" hidden></div>
+        </div>
+
+        <button type="button" class="navbar__icon-btn" id="cart-open-btn" aria-label="Open shopping bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="navbar__badge" id="cart-badge" hidden>0</span>
+        </button>
+
+        <button type="button" class="navbar__icon-btn" id="account-btn" aria-label="Member rituals account">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 3. ARCHITECTURAL BOTANICAL HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img src="assets/images/hero-botanical.png" alt="CÉYLUNE calm architectural botanical interior with bonsai tree and apothecary vanity" class="hero__img" id="hero-img" />
+        <div class="hero__gradient"></div>
+      </div>
+
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="hero-line"><span class="hero-line__inner">Botanical</span></span>
+            <span class="hero-line"><span class="hero-line__inner"><em class="serif-italic hero__accent">Skincare</em> for</span></span>
+            <span class="hero-line"><span class="hero-line__inner">slower rituals</span></span>
+          </h1>
+          <p class="hero__desc">
+            Cold-pressed oils, refillable glass and plant-first formulas, made in small batches so your shelf stays simple and your skin stays calm.
+          </p>
+          <a href="#products" class="btn btn--cream hero__cta">
+            <span>Shop now</span>
+            <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <a href="#products" class="hero__scroll-cue" aria-label="Scroll down to products">
+          <span class="mouse-icon">
+            <span class="mouse-icon__wheel"></span>
+          </span>
+        </a>
+
+        <aside class="hero__stat-card" aria-label="Sustainability highlight">
+          <div class="hero__stat-top">
+            <ul class="hero__stat-list">
+              <li>Plant-derived.</li>
+              <li>Refillable.</li>
+              <li>Skin-kind.</li>
+            </ul>
+            <span class="hero__stat-sprout" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22v-9"></path>
+                <path d="M12 13C7.5 13 4 9.5 4 5c4.5 0 8 3.5 8 8Z"></path>
+                <path d="M12 13c4.5 0 8-3.5 8-8-4.5 0-8 3.5-8 8Z"></path>
+              </svg>
+            </span>
+          </div>
+          <div class="hero__stat-number serif-italic" id="hero-stat-counter">98%</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. PLANT-FIRST ESSENTIALS / BESTSELLING PRODUCTS -->
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <h2 class="section-title">
+            Plant-first essentials,<br />
+            bestselling <span class="sparkle" aria-hidden="true">&#10022;</span> <em class="serif-italic">Products</em>
+          </h2>
+          <a href="#bestsellers" class="text-link">
+            <span>More products</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="carousel-shell reveal-up">
+          <button type="button" class="carousel-arrow carousel-arrow--prev" id="prod-prev" aria-label="Previous products">
+            <span aria-hidden="true">&larr;</span>
+          </button>
+
+          <div class="products-track" id="products-track">
+            <!-- Rendered dynamically via script.js for interactive swatches & cart state -->
+          </div>
+
+          <button type="button" class="carousel-arrow carousel-arrow--next" id="prod-next" aria-label="Next products">
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="carousel-progress" aria-hidden="true">
+          <div class="carousel-progress__bar" id="prod-progress-bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SCROLL-EXPANDING APOTHECARY MANIFESTO -->
+    <section class="section apothecary-section" id="apothecary">
+      <div class="container apothecary-outer">
+        <div class="apothecary-card" id="apothecary-card">
+          <img src="assets/images/apothecary-shelf.png" alt="CÉYLUNE apothecary wooden shelves with small-batch glass bottles" class="apothecary-card__img" />
+          <div class="apothecary-card__overlay"></div>
+          <div class="apothecary-card__content">
+            <p class="manifesto-text" id="manifesto-text">
+              We blend <em class="serif-italic manifesto-accent">skincare</em> you can trust for years to come, through busy mornings and <em class="serif-italic manifesto-accent">slow evenings.</em> Every bottle is poured by hand in our apothecary, from <em class="serif-italic manifesto-accent">cold-pressed botanicals</em> and nothing you can’t pronounce.
+            </p>
+          </div>
+        </div>
+
+        <!-- 6. THREE BOTANICAL PILLAR CARDS -->
+        <div class="pillars-grid reveal-up">
+          <div class="pillar-card pillar-card--rect">
+            <span class="pillar-card__icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22v-9"></path>
+                <path d="M12 13C7.5 13 4 9.5 4 5c4.5 0 8 3.5 8 8Z"></path>
+                <path d="M12 13c4.5 0 8-3.5 8-8-4.5 0-8 3.5-8 8Z"></path>
+              </svg>
+            </span>
+            <div class="pillar-card__label">
+              <em class="serif-italic">Cold</em>
+              <span>Pressed</span>
+            </div>
+          </div>
+
+          <div class="pillar-card pillar-card--pill">
+            <span class="pillar-card__icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 0 0-15.5-6.36L3 8"></path>
+                <path d="M3 3v5h5"></path>
+                <path d="M3 12a9 9 0 0 0 15.5 6.36L21 16"></path>
+                <path d="M16 16h5v5"></path>
+              </svg>
+            </span>
+            <div class="pillar-card__label">
+              <em class="serif-italic">Endless</em>
+              <span>Refills</span>
+            </div>
+          </div>
+
+          <div class="pillar-card pillar-card--rect">
+            <span class="pillar-card__icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </span>
+            <div class="pillar-card__label">
+              <em class="serif-italic">Cruelty</em>
+              <span>Free, always</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EXPLORE OUR GENTLE & PLANT-FIRST RITUALS -->
+    <section class="section rituals-section" id="rituals">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <h2 class="section-title">
+            Explore our gentle and<br />
+            plant-first <span class="sparkle" aria-hidden="true">&#10022;</span> <em class="serif-italic">Rituals</em>
+          </h2>
+        </div>
+
+        <div class="rituals-grid">
+          <article class="ritual-card" style="--stagger: 0ms" data-filter-product="rosehip-serum">
+            <img src="assets/images/ritual-face.png" alt="FaceRitual golden facial oil dropper" class="ritual-card__img" />
+            <div class="ritual-card__shade"></div>
+            <div class="ritual-card__body">
+              <h3 class="ritual-card__title">
+                <span>Explore</span>
+                <em class="serif-italic">FaceRitual</em>
+              </h3>
+              <a href="#products" class="ritual-card__btn" data-quick-add="rosehip-serum">Shop <span>&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="ritual-card" style="--stagger: 90ms" data-filter-product="body-oil">
+            <img src="assets/images/ritual-body.png" alt="BodyBloom botanical flower bath" class="ritual-card__img" />
+            <div class="ritual-card__shade"></div>
+            <div class="ritual-card__body">
+              <h3 class="ritual-card__title">
+                <span>Explore</span>
+                <em class="serif-italic">BodyBloom</em>
+              </h3>
+              <a href="#products" class="ritual-card__btn" data-quick-add="body-oil">Shop <span>&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="ritual-card" style="--stagger: 180ms" data-filter-product="olive-trio">
+            <img src="assets/images/ritual-bath.png" alt="BathHouse apothecary wash on porcelain tub" class="ritual-card__img" />
+            <div class="ritual-card__shade"></div>
+            <div class="ritual-card__body">
+              <h3 class="ritual-card__title">
+                <span>Explore</span>
+                <em class="serif-italic">BathHouse</em>
+              </h3>
+              <a href="#products" class="ritual-card__btn" data-quick-add="olive-trio">Shop <span>&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="ritual-card" style="--stagger: 270ms" data-filter-product="calendula-balm">
+            <img src="assets/images/ritual-home.png" alt="HomeGlow botanical candle in glass apothecary vessel" class="ritual-card__img" />
+            <div class="ritual-card__shade"></div>
+            <div class="ritual-card__body">
+              <h3 class="ritual-card__title">
+                <span>Explore</span>
+                <em class="serif-italic">HomeGlow</em>
+              </h3>
+              <a href="#products" class="ritual-card__btn" data-quick-add="calendula-balm">Shop <span>&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SPLIT FEATURE SHOWCASES: BEST SELLERS & NEW ARRIVAL -->
+    <section class="section features-section" id="bestsellers">
+      <div class="container">
+        <!-- Row 1: Best sellers -->
+        <div class="feature-row">
+          <div class="feature-row__text reveal-up">
+            <h2 class="feature-row__heading">
+              Best <em class="serif-italic">sellers</em>
+            </h2>
+            <p class="feature-row__desc">
+              Our three most-refilled bottles: a cleansing gel, a toner and a body milk, poured into olive glass that protects every botanical from the light.
+            </p>
+            <button type="button" class="btn btn--plum" data-add-id="olive-trio">
+              <span>Shop now</span>
+              <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+
+          <div class="feature-row__media curtain-reveal" data-curtain>
+            <div class="curtain-reveal__veil"></div>
+            <img src="assets/images/bestsellers-trio.png" alt="CÉYLUNE three olive glass apothecary bottles" class="feature-row__img" />
+          </div>
+        </div>
+
+        <!-- Row 2: New Arrival -->
+        <div class="feature-row feature-row--reverse">
+          <div class="feature-row__media curtain-reveal" data-curtain>
+            <div class="curtain-reveal__veil"></div>
+            <img src="assets/images/new-arrival-saffron.png" alt="CÉYLUNE Saffron Glow Drops floating amber bottle with golden droplet" class="feature-row__img" />
+          </div>
+
+          <div class="feature-row__text reveal-up">
+            <h2 class="feature-row__heading">
+              New <em class="serif-italic">Arrival</em>
+            </h2>
+            <p class="feature-row__desc">
+              Saffron Glow Drops: a featherweight facial oil with bakuchiol and saffron, for a soft, even glow that lasts all day.
+            </p>
+            <button type="button" class="btn btn--plum" data-add-id="saffron-drops">
+              <span>Shop now</span>
+              <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. THOUGHTFUL, SKIN-FIRST IDEAS & INSPIRATION GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <h2 class="section-title">
+            Thoughtful, skin-first ideas<br />
+            and inspiration <span class="sparkle" aria-hidden="true">&#10022;</span> <em class="serif-italic">Gallery</em>
+          </h2>
+          <div class="gallery-controls">
+            <button type="button" class="round-nav-btn" id="gallery-prev" aria-label="Scroll gallery left">&larr;</button>
+            <button type="button" class="round-nav-btn" id="gallery-next" aria-label="Scroll gallery right">&rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-strip-wrap reveal-up">
+        <div class="gallery-strip" id="gallery-strip">
+          <figure class="gallery-item gallery-item--short">
+            <img src="assets/images/ritual-face.png" alt="Drop Ritual hands with amber dropper" />
+            <figcaption><em class="serif-italic">Drop</em> Ritual</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--tall">
+            <img src="assets/images/gallery-rose.png" alt="Rose Harvest dried botanicals" />
+            <figcaption><em class="serif-italic">Rose</em> Harvest</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--short">
+            <img src="assets/images/gallery-small-batch.png" alt="Small Batch amber apothecary vessels" />
+            <figcaption><em class="serif-italic">Small</em> Batch</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--tall">
+            <img src="assets/images/gallery-wraps.png" alt="Paper Wraps low-waste packaging" />
+            <figcaption><em class="serif-italic">Paper</em> Wraps</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--short">
+            <img src="assets/images/gallery-milk-bath.png" alt="Milk Bath chamomile soak" />
+            <figcaption><em class="serif-italic">Milk</em> Bath</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--tall">
+            <img src="assets/images/gallery-pressed.png" alt="Pressed Botanicals herbarium sheet" />
+            <figcaption><em class="serif-italic">Pressed</em> Botanicals</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. ANIMATED RATING COUNTER & MARQUEE REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-panel reveal-up" id="reviews-panel">
+          <div class="reviews-summary">
+            <div class="reviews-score">
+              <span class="reviews-score__value serif-italic" id="rating-counter">0.0</span>
+              <span class="reviews-score__max">/5</span>
+            </div>
+            <p class="reviews-summary__meta">
+              More than <strong id="reviews-count">0</strong><br />
+              five-star reviews for our refillable range
+            </p>
+          </div>
+
+          <div class="reviews-marquee-mask">
+            <div class="reviews-marquee" id="reviews-marquee">
+              <div class="reviews-marquee__group">
+                <article class="review-card">
+                  <span class="review-card__quote" aria-hidden="true">“</span>
+                  <p class="review-card__body">Put the rosehip serum on overnight, and I woke up looking like I slept ten hours.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Clara Chen</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote" aria-hidden="true">“</span>
+                  <p class="review-card__body">Sensitive skin and zero reactions. The calendula balm is in every bag I own.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Tom Bellamy</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote" aria-hidden="true">“</span>
+                  <p class="review-card__body">Smells like a garden after rain. Fast delivery and beautiful wrapping.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Sofía Marín</strong>
+                    <span>Gift buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote" aria-hidden="true">“</span>
+                  <p class="review-card__body">The body oil sinks in within a minute and my skin has never felt this calm in winter.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Amara Okafor</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote" aria-hidden="true">“</span>
+                  <p class="review-card__body">Refills arrive right on time and the olive glass bottle lives on my sink — a brand that cares.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Lena Lindqvist</strong>
+                    <span>Subscriber</span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Duplicate group for seamless infinite loop -->
+              <div class="reviews-marquee__group" aria-hidden="true">
+                <article class="review-card">
+                  <span class="review-card__quote">“</span>
+                  <p class="review-card__body">Put the rosehip serum on overnight, and I woke up looking like I slept ten hours.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Clara Chen</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote">“</span>
+                  <p class="review-card__body">Sensitive skin and zero reactions. The calendula balm is in every bag I own.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Tom Bellamy</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote">“</span>
+                  <p class="review-card__body">Smells like a garden after rain. Fast delivery and beautiful wrapping.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Sofía Marín</strong>
+                    <span>Gift buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote">“</span>
+                  <p class="review-card__body">The body oil sinks in within a minute and my skin has never felt this calm in winter.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Amara Okafor</strong>
+                    <span>Verified buyer</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <span class="review-card__quote">“</span>
+                  <p class="review-card__body">Refills arrive right on time and the olive glass bottle lives on my sink — a brand that cares.</p>
+                  <div class="review-card__footer">
+                    <strong class="serif-italic">Lena Lindqvist</strong>
+                    <span>Subscriber</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FANNED EDITORIAL CARDS & SUSTAINABILITY COMMITMENT -->
+    <section class="section commitment-section" id="commitment">
+      <div class="container commitment-inner">
+        <div class="fan-deck" id="fan-deck">
+          <div class="fan-deck__card fan-deck__card--left">
+            <img src="assets/images/gallery-milk-bath.png" alt="Botanical ritual droplets" />
+          </div>
+          <div class="fan-deck__card fan-deck__card--center">
+            <img src="assets/images/gallery-portrait.png" alt="CÉYLUNE slow botanical muse" />
+          </div>
+          <div class="fan-deck__card fan-deck__card--right">
+            <img src="assets/images/ritual-face.png" alt="Golden oil dropper in sunlight" />
+          </div>
+        </div>
+
+        <p class="commitment-copy reveal-up">
+          Discover our commitment to
+          <span class="inline-photo-pill"><img src="assets/images/gallery-pressed.png" alt="" /></span>
+          <em class="serif-italic commitment-accent">plant-born</em> ingredients, low-waste refills and
+          <em class="serif-italic commitment-accent">fair sourcing</em> partnerships, all poured to support healthier skin and a
+          <span class="inline-photo-pill"><img src="assets/images/gallery-rose.png" alt="" /></span>
+          <em class="serif-italic commitment-accent">gentler planet.</em>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. DEEP PLUM FOOTER WITH MONUMENTAL CÉYLUNE WORDMARK -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__newsletter">
+          <h2 class="footer__heading">
+            Slow notes, <em class="serif-italic footer__accent">once a month</em>
+          </h2>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-form__input" id="newsletter-email" placeholder="you@example.com" required aria-label="Email address" />
+            <button type="submit" class="btn btn--cream newsletter-form__btn">Subscribe</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" hidden></p>
+        </div>
+
+        <div class="footer__nav">
+          <div class="footer__col">
+            <h3 class="serif-italic footer__col-title">Shop</h3>
+            <ul>
+              <li><a href="#products">Face</a></li>
+              <li><a href="#products">Body</a></li>
+              <li><a href="#rituals">Bath</a></li>
+              <li><a href="#bestsellers">Refills</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="serif-italic footer__col-title">About</h3>
+            <ul>
+              <li><a href="#apothecary">Our apothecary</a></li>
+              <li><a href="#commitment">Ingredients</a></li>
+              <li><a href="#gallery">Journal</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="serif-italic footer__col-title">Help</h3>
+            <ul>
+              <li><a href="#footer" data-info-modal="shipping">Shipping</a></li>
+              <li><a href="#footer" data-info-modal="returns">Returns</a></li>
+              <li><a href="#footer" data-info-modal="contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__wordmark-wrap">
+        <div class="footer__wordmark serif-italic" aria-label="CÉYLUNE">CÉYLUNE</div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 CÉYLUNE Botanicals. Crafted in small batches.</span>
+        <a href="#top" class="footer__back-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-message">Rosehip Serum added to your bag</span>
+  </div>
+
+  <!-- SLIDE-OVER SHOPPING BAG DRAWER ("Your bag") -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Your <em class="serif-italic">bag</em></h2>
+      <button type="button" class="cart-drawer__close" id="cart-close-btn" aria-label="Close bag">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer__items" id="cart-items">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-drawer__subtotal">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+      <button type="button" class="btn btn--plum cart-drawer__checkout" id="checkout-btn">
+        Checkout
+      </button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
